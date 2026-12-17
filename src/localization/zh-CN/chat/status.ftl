@@ -1,0 +1,10 @@
+available-status-type = 空闲
+away-status-type = 离开
+unavailable-status-type = 忙碌
+offline-status-type = 脱机
+invisible-status-type = 隐身
+idle-status-type = 空闲
+mobile-status-type = 移动版
+unknown-status-type = 未知
+status-with-status-message = { $statusType } - { $statusMessage }
+messenger-status-default-idle-away-message = 我暂时不在电脑旁。

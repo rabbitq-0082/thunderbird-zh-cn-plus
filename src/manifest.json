@@ -1,0 +1,20 @@
+{
+  "langpack_id": "zh-CN-supplement",
+  "manifest_version": 2,
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zhcn-supplement-162@local.invalid",
+      "strict_min_version": "162.0",
+      "strict_max_version": "162.*"
+    }
+  },
+  "name": "简体中文补充包（Thunderbird 162）",
+  "description": "本地语言包。保留原版简体中文，补齐菜单、设置、日历等界面翻译。仅含语言资源。",
+  "version": "162.0.1",
+  "languages": {
+    "zh-CN": {
+      "version": "20261217000001",
+      "chrome_resources": {}
+    }
+  }
+}

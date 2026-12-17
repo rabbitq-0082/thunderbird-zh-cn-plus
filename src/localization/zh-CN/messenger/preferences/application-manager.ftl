@@ -1,0 +1,10 @@
+app-manager-dialog-title = 应用程序详细信息
+app-manager-description-file = 如下应用程序可用来处理“{ $description } 内容”。
+app-manager-description-protocol = 如下应用程序可用来处理“{ $description } 链接”。
+app-manager-web-app =
+    .value = 此网页应用程序位于：
+app-manager-local-app =
+    .value = 此应用程序位于：
+remove-app-button =
+    .label = 移除
+    .accesskey = R

@@ -1,0 +1,145 @@
+toolbar-context-menu-menu-bar =
+    .toolbarname = 菜单栏
+    .accesskey = M
+menu-tools-settings =
+    .label = 设置
+    .accesskey = e
+menu-addons-and-themes =
+    .label = 扩展和主题
+    .accesskey = A
+menu-export-for-mobile =
+    .label = 导出到移动设备…
+    .accesskey = p
+menu-help-help-title =
+    .label = 帮助
+    .accesskey = H
+menu-help-get-help =
+    .label = 获取帮助
+    .accesskey = H
+menu-help-get-release-help =
+    .label = 获取 { -brand-short-name } 帮助
+    .accesskey = R
+menu-help-shortcuts =
+    .label = 键盘快捷键
+    .accesskey = K
+menu-help-get-involved =
+    .label = 参与进来
+    .accesskey = G
+menu-help-donation =
+    .label = 向我们捐款
+    .accesskey = D
+menu-help-share-feedback =
+    .label = 分享想法和反馈
+    .accesskey = S
+menu-help-enter-troubleshoot-mode =
+    .label = 排障模式…
+    .accesskey = T
+menu-help-exit-troubleshoot-mode =
+    .label = 关闭排障模式
+    .accesskey = O
+menu-help-troubleshooting-info =
+    .label = 排障信息
+    .accesskey = I
+menu-help-about-product =
+    .label = 关于 { -brand-short-name }
+    .accesskey = A
+menu-quit =
+    .label =
+        { PLATFORM() ->
+            [windows] 退出
+           *[other] 退出
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] x
+           *[other] Q
+        }
+menu-quit-mac =
+    .label = 退出 { -brand-shorter-name }
+system-tray-menuitem-quit =
+    { PLATFORM() ->
+        [windows] 退出 { -brand-full-name }
+       *[other] 退出 { -brand-full-name }
+    }
+quit-app-shortcut =
+    .key = Q
+toolbar-spam-button =
+    .label = 垃圾邮件
+    .tooltiptext = 将选中的邮件标记为垃圾邮件
+toolbar-not-spam-button =
+    .label = 非垃圾邮件
+    .tooltiptext = 将选中的邮件标记为非垃圾邮件
+toolbar-delete-button =
+    .label = 删除
+    .tooltiptext = 删除选择的消息或文件夹
+toolbar-undelete-button =
+    .label = 恢复
+    .tooltiptext = 恢复选择的消息或文件夹
+menu-view-repair-text-encoding =
+    .label = 修复文字编码
+    .accesskey = c
+menu-view-folders-toggle-header =
+    .label = 文件夹窗格标题
+    .accesskey = F
+menu-view-toggle-thread-pane-header =
+    .label = 消息标题
+    .accesskey = H
+menu-font-size-label =
+    .label = 字号
+    .accesskey = o
+menuitem-font-size-enlarge =
+    .label = 增大字号
+    .accesskey = I
+menuitem-font-size-reduce =
+    .label = 减小字号
+    .accesskey = D
+menuitem-font-size-reset =
+    .label = 重置字号
+    .accesskey = R
+mail-uidensity-label =
+    .label = 密度
+    .accesskey = D
+mail-uidensity-compact =
+    .label = 紧凑
+    .accesskey = C
+mail-uidensity-default =
+    .label = 默认
+    .accesskey = D
+mail-uidensity-relaxed =
+    .label = 宽松
+    .accesskey = R
+menu-spaces-toolbar-button =
+    .label = 空间工具栏
+    .accesskey = S
+file-new-email-account =
+    .label = 邮箱账户...
+    .accesskey = E
+file-new-newsgroup-account =
+    .label = 新闻组账户…
+    .accesskey = N
+file-new-addressbook =
+    .label = 通讯录
+    .accesskey = A
+file-new-local-addressbook =
+    .label = 本地通讯录
+    .accesskey = A
+file-new-carddav-addressbook =
+    .label = CardDav 通讯录
+    .accesskey = C
+file-new-ldap-addressbook =
+    .label = LDAP 通讯录
+    .accesskey = L
+
+## 简体中文补充译文 (MPL-2.0)
+
+system-tray-app-name = { -brand-full-name }
+menu-accounts =
+    .label = 账户
+    .accesskey =
+        { PLATFORM() ->
+            [linux] A
+           *[other] n
+        }
+file-new-mailing-list =
+    .label = 邮件列表…
+    .accesskey = I

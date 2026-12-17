@@ -1,0 +1,14 @@
+history-title = 更新历史
+history-intro = 以下更新已安装
+close-button-label =
+    .buttonlabelcancel = 关闭
+    .title = 更新历史
+no-updates-label = 还没有安装过更新
+name-header = 更新名称
+date-header = 安装日期
+type-header = 类型
+state-header = 状态
+update-full-build-name = { $name } ({ $buildID })
+update-details = 详细信息
+update-installed-on = 安装时间： { $date }
+update-status = 状态： { $status }

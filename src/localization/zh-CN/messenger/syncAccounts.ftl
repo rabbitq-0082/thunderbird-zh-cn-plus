@@ -1,0 +1,10 @@
+sync-verification-sent-title = 已发出验证邮件
+sync-verification-sent-body = 验证链接已发送到 { $userEmail }。
+sync-verification-not-sent-title = 无法发送验证邮件
+sync-verification-not-sent-body = 我们目前无法发送验证邮件，请稍后再试。
+sync-signout-dialog-title = 确定要退出账户吗？
+sync-signout-dialog-body = 已同步的数据将保留在您的账户中。
+sync-signout-dialog-button = 退出
+sync-disconnect-dialog-title = 要断开连接吗？
+sync-disconnect-dialog-body = { -brand-product-name } 将停止同步，但不会删除此设备上的任何数据。
+sync-disconnect-dialog-button = 断开连接

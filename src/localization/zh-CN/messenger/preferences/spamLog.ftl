@@ -1,0 +1,9 @@
+spam-log-title = 自适应垃圾邮件日志
+spam-log-info-label =
+    .value = 自适应垃圾邮件控制活动日志。
+clear-log-button =
+    .label = 清空日志
+    .accesskey = C
+spam-log-dialog =
+    .buttonlabelaccept = 关闭
+    .buttonaccesskeyaccept = o

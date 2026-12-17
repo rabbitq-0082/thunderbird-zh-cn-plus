@@ -1,0 +1,12 @@
+compact-folders-dialog-title = 压缩邮件夹
+compact-dialog =
+    .buttonlabelaccept = 立即压缩
+    .buttonlabelcancel = 以后再提醒我
+    .buttonlabelextra1 = 详细了解…
+    .buttonaccesskeyaccept = C
+    .buttonaccesskeycancel = R
+    .buttonaccesskeyextra1 = L
+compact-dialog-message = { -brand-short-name } 需要定期压缩您的邮件夹，以提升性能。此操作可释放出 { $data } 磁盘空间，且不会影响邮件内容。若要让 { -brand-short-name } 未来自动进行压缩而不再询问，请勾选“{ compact-dialog.buttonlabelaccept }”旁的选择框。
+compact-dialog-never-ask-checkbox =
+    .label = 未来自动压缩邮件夹
+    .accesskey = a

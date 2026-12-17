@@ -1,0 +1,16 @@
+/dist/
+*.xpi
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.*
+*.swp
+*~

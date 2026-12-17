@@ -1,0 +1,13 @@
+profiledowngrade-window2 =
+    .style = min-width: 490px;
+    .title = 您启动了旧版的 { -brand-product-name }
+profiledowngrade-window-create =
+    .label = 新建配置文件
+profiledowngrade-sync2 = 使用旧版的 { -brand-product-name } 可能造成现有 { -brand-product-name } 配置文件中保存的书签和历史记录损坏。为了保护您的信息，请为此版 { -brand-short-name } 创建新的配置文件。您可以随时登录账户，在不同的配置之间同步书签与历史记录。
+profiledowngrade-nosync = 使用旧版的 { -brand-product-name } 可能造成现有 { -brand-product-name } 配置文件中保存的书签和历史记录损坏。为了保护您的信息，请为此版 { -brand-short-name } 创建新的配置文件。
+profiledowngrade-quit =
+    .label =
+        { PLATFORM() ->
+            [windows] 退出
+           *[other] 退出
+        }

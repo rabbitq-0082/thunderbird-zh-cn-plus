@@ -1,0 +1,40 @@
+offline-dialog-title = 脱机设置
+
+## 简体中文补充译文 (MPL-2.0)
+
+autodetect-connection-label =
+    .label = 检测到网络连接时自动切换模式
+    .accesskey = d
+offline-startup-label = 打开 { -brand-short-name } 时：
+status-radio-last-used =
+    .label = 沿用上次的连接模式
+    .accesskey = U
+status-radio-ask-connect =
+    .label = 询问是否联网
+    .accesskey = k
+status-radio-start-online =
+    .label = 以在线模式启动
+    .accesskey = l
+status-radio-start-offline =
+    .label = 以离线模式启动
+    .accesskey = f
+going-online-prompt = 发送发件箱中的待发邮件
+going-online-send =
+    .label = 是，自动发送
+    .accesskey = Y
+going-online-keep =
+    .label = 否，保留在发件箱中
+    .accesskey = N
+going-online-ask-send =
+    .label = 发送前询问我
+    .accesskey = s
+going-offline-prompt = 要下载邮件以供离线阅读吗？
+going-offline-download =
+    .label = 是，自动下载
+    .accesskey = e
+going-offline-keep =
+    .label = 否，不下载
+    .accesskey = o
+going-offline-ask-download =
+    .label = 下载前询问我
+    .accesskey = a

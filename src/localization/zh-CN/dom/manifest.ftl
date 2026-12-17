@@ -1,0 +1,15 @@
+dom-manifest-id-is-invalid = id 成员未解析为有效 URL。
+dom-manifest-id-not-same-origin = id 成员须与 start_url 成员的 origin 相同。
+dom-manifest-should-be-object = 清单应该是一个对象。
+dom-manifest-scope-url-invalid = 作用域 URL 无效。
+dom-manifest-scope-not-same-origin = 作用域 URL 必须与文档同源。
+dom-manifest-start-url-outside-scope = 起始 URL 在作用域之外，因此作用域无效。
+dom-manifest-start-url-invalid = 起始 URL 无效。
+dom-manifest-start-url-should-be-same-origin = 起始 URL 必须与文档同源。
+dom-manifest-invalid-type = 预期是 { $objectName } 的 { $property } 成员是一个 { $expectedType }。
+dom-manifest-invalid-css-color = { $property }: { $value } 不是一个有效的 CSS 颜色。
+dom-manifest-lang-is-invalid = { $property }: { $value } 不是一个有效的语言代码。
+dom-manifest-image-url-is-invalid = 索引 { $index } 的 { $memberName } 无效。{ $member } 成员网址 { $value } 无效
+dom-manifest-image-unusable = 索引 { $index } 的 { $memberName } 项目缺乏适用目标。其将被忽略。
+dom-manifest-image-unsupported-purposes = 索引 { $index } 的 { $memberName } 项目包含不支持的目标：{ $purposes }。
+dom-manifest-image-repeated-purposes = 索引 { $index } 的 { $memberName } 项目包含重复的目标：{ $purposes }。
